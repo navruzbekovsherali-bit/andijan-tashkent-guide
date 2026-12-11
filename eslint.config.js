@@ -61,6 +61,6 @@ export default [
     },
   },
   {
-    ignores: ['dist', 'node_modules', '.github', 'types.generated.d.ts', '.astro', 'public/tracker'],
+    ignores: ['dist', 'node_modules', '.github', 'types.generated.d.ts', '.astro', 'public/tracker', 'public/tracker-sw.js'],
   },
 ];

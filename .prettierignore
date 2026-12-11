@@ -3,3 +3,5 @@ node_modules
 .github
 .changeset
 public/tracker
+public/tracker.html
+public/tracker-sw.js
