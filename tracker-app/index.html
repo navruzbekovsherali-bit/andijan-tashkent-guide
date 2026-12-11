@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Куда ушли деньги</title>
 <meta name="claude:search" content="Личный трекер расходов и доходов в сумах. Записи добавляются большой кнопкой плюс через форму с категориями и датой или одной строкой, а приложение само понимает сумму, доход это или расход, и категорию, в том числе по-узбекски. Тёмный ночной экран с кольцевой диаграммой категорий, месячным лимитом, крупнейшими тратами и историей. Похоже на бюджетное приложение или финансовый дневник.">
-<link rel="manifest" href="/tracker/manifest.webmanifest">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#14171a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Расходы">
-<link rel="apple-touch-icon" href="/tracker/icon-180.png">
-<link rel="icon" href="/tracker/icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
 <style>
@@ -1131,6 +1131,6 @@ init();
 }
 
 </script>
-<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('/tracker-sw.js', {scope: '/tracker'}).catch(() => {}));</script>
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
 </body>
 </html>
