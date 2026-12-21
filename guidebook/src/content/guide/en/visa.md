@@ -63,6 +63,6 @@ The bank is inviting you to work and acts as your inviting party, so it does mos
 
 1. **Tell the adaptation specialist** that you have the visa and agree on your arrival date.
 2. **Pack** — the list is on the page [“What to pack”](../packing/).
-3. **After you land** you have 3 days to register where you live — see [“Registration: the 3-day rule”](../registration/).
+3. **After you land** you have 3 working days to be registered at your place of stay (Presidential Decree UP-255 of 01.12.2026) — see [“Registration: the 3-working-day rule”](../registration/).
 
 > **Tip.** Take photos of your visa and passport and keep them on your phone and in the cloud. If a document gets lost, a copy makes replacing it much easier.

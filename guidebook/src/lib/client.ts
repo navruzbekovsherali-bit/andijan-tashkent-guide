@@ -571,9 +571,9 @@ const REELS: Record<
     posterEn: 'video/hotel-en-poster.webp',
     srcUz: 'video/hotel-uz.mp4',
     posterUz: 'video/hotel-uz-poster.webp',
-    ru: ['Отель и регистрация', 'Из аэропорта в отель, регистрация на ресепшене и талон — за 30 секунд.', ''],
-    en: ['Hotel and registration', 'From the airport to the hotel, registration at reception and the slip — in 30 seconds.', ''],
-    uz: ['Mehmonxona va roʻyxatdan oʻtish', 'Aeroportdan mehmonxonaga, resepshnda roʻyxatdan oʻtish va talon — 30 soniyada.', ''],
+    ru: ['Отель и регистрация', 'Из аэропорта в отель, регистрация сразу при заселении и листок с QR-кодом.', ''],
+    en: ['Hotel and registration', 'From the airport to the hotel, registration on check-in and a slip with a QR code.', ''],
+    uz: ['Mehmonxona va roʻyxatdan oʻtish', 'Aeroportdan mehmonxonaga, joylashganda darhol roʻyxat va QR-kodli varaq.', ''],
   },
   arrival: {
     src: 'video/arrival-ru.mp4',
@@ -621,7 +621,7 @@ const FILMS: Record<string, [[string, string], [string, string], [string, string
   culture: [['Культурный код', 'Чай, хлеб и приветствие — три правила гостеприимства.'], ['The cultural code', 'Tea, bread and a greeting — three rules of hospitality.'], ['Madaniy kod', 'Choy, non va salomlashish — mehmondoʻstlikning uch qoidasi.']],
   medicine: [['Если нужен врач', '103, клиники и страховка, антибиотики по рецепту.'], ['If you need a doctor', '103, clinics and insurance, antibiotics on prescription.'], ['Shifokor kerak boʻlsa', '103, klinikalar va sugʻurta, antibiotiklar retsept bilan.']],
   visa: [['Виза в Узбекистан', 'Анкета на visa.mfa.uz, подача через банк и консульство.'], ['Your visa for Uzbekistan', 'The form on visa.mfa.uz, filing through the bank, and the consulate.'], ['Oʻzbekistonga viza', 'visa.mfa.uz’dagi anketa, bank orqali topshirish va konsullik.']],
-  stay: [['Правило 3 дней', 'Регистрация после прилёта и после каждого переезда.'], ['The 3-day rule', 'Registration after you arrive and after every move.'], ['3 kun qoidasi', 'Kelgandan keyin va har bir koʻchishdan keyin roʻyxat.']],
+  stay: [['Правило 3 рабочих дней', 'Регистрация по Указу УП-255: после въезда и после каждого переезда.'], ['The 3-working-day rule', 'Registration under Decree UP-255: after you enter and after every move.'], ['3 ish kuni qoidasi', 'PF-255 Farmoni boʻyicha roʻyxat: kirgandan va har bir koʻchishdan keyin.']],
   cities: [['Путешествие по Узбекистану', 'Ташкент, Самарканд, Бухара, Хива и Андижан на одной карте.'], ['Travelling around Uzbekistan', 'Tashkent, Samarkand, Bukhara, Khiva and Andijan on one map.'], ['Oʻzbekiston boʻylab sayohat', 'Toshkent, Samarqand, Buxoro, Xiva va Andijon bitta xaritada.']],
 };
 for (const [name, [ru, en, uz]] of Object.entries(FILMS)) {

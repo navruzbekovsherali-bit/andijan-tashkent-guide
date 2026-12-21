@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <title>Three-day rule film</title>
-<!-- "The 3-day rule" film: the hotel registers you within 3 days of arrival; every move (another hotel, a flat)
-     means a new registration within 3 days, in a flat the owner does it; late means a fine, unpaid means expulsion. -->
+<!-- "The 3-working-day rule" film (Presidential Decree UP-255 of 01.12.2026, Annex 1): 3 working days after entry; a hotel
+     registers you on check-in; moving within the city — by the next working day; late means a fine, expulsion is possible. -->
 <link rel="stylesheet" href="film.css" />
 <style>
   .sign { font: 800 44px 'Onest'; letter-spacing: 0.08em; }
@@ -12,6 +12,8 @@
   .pips span { display: grid; place-items: center; height: 92px; border-radius: 22px; background: var(--paper-2); font-size: 30px; font-weight: 750; color: var(--ink-3); }
   .pips span.on { background: var(--brand); color: #fff; }
   .pips.four { grid-template-columns: repeat(4, 1fr); }
+  .pips.four span { font-size: 24px; }
+  #p2 { grid-template-columns: 1fr; }
   .pips span.late { background: var(--red); color: #fff; }
   .card { padding-bottom: 50px; }
   .card h3 { margin-bottom: 26px; font-size: 52px; }
@@ -77,34 +79,34 @@
 const { p, key, fade, $, set, card, person, walk, init, captions, progress, final, play, TICK, easeOut, back, stamp } = Film;
 const T = init({
   ru: {
-    c: [['Прилёт', 'Отель — за 3 дня', 'Регистрацию оформляет отель. При выезде возьмите талон.'],
-        ['Переезд', 'Сменили жильё — заново', 'Другой отель или квартира — новая регистрация, тоже за 3 дня.'],
-        ['Важно', 'Не успели за 3 дня?', 'Штраф от 2,2 млн сум, а если не оплатить — высылка из страны.', 'red']],
-    hotel: 'ОТЕЛЬ', day: 'День', move: 'Переезд в квартиру',
-    h1K: 'После прилёта', h1H: 'Регистрация в отеле', ok1: 'Оформляет отель',
-    h2K: 'Новое место', h2H: 'Регистрация в квартире', ok2: 'Оформляет собственник жилья',
-    owner: 'Оформлю вам регистрацию', h3K: 'Опоздали с регистрацией', h3H: 'Последствия', r1L: 'Штраф', r1V: 'от 2,2 млн сум', r2L: 'Если не оплатить', r2V: 'высылка из страны', fst: 'ШТРАФ',
-    final: { title: 'Правило 3 дней', items: [{ text: 'Прилетели — регистрация за 3 дня' }, { text: 'Сменили отель — снова за 3 дня' }, { text: 'В квартире регистрирует собственник' }, { text: 'Не уверены — спросите', small: 'Специалист по адаптации поможет', next: true }] },
+    c: [['Прилёт', '3 рабочих дня', 'Столько даётся на регистрацию после въезда. В отеле её оформляют сразу при заселении.'],
+        ['Переезд', 'Новый адрес — заново', 'В том же городе — к следующему рабочему дню, в другой регион — за 3 рабочих дня.'],
+        ['Важно', 'Не успели?', 'Штраф от 2,2 млн сум, возможны высылка и запрет въезда до 3 лет.', 'red']],
+    hotel: 'ОТЕЛЬ', day: 'Раб. день', next: 'Следующий рабочий день', late: 'Позже', move: 'Переезд в квартиру',
+    h1K: 'После въезда', h1H: 'Регистрация — 3 рабочих дня', ok1: 'В отеле — сразу при заселении',
+    h2K: 'Переезд в том же городе', h2H: 'Регистрация в квартире', ok2: 'Оформляет собственник жилья',
+    owner: 'Оформлю вам регистрацию', h3K: 'Опоздали', h3H: 'Последствия', r1L: 'Штраф', r1V: 'от 2,2 млн сум', r2L: 'Также возможно', r2V: 'высылка и запрет въезда', fst: 'ШТРАФ',
+    final: { title: 'Правило 3 рабочих дней', items: [{ text: 'После въезда — 3 рабочих дня' }, { text: 'Отель регистрирует сразу' }, { text: 'Переезд в городе — к след. рабочему дню' }, { text: 'Основание — Указ Президента УП-255', small: 'от 01.12.2026 · текст на lex.uz', next: true }] },
   },
   en: {
-    c: [['Arrival', 'The hotel — within 3 days', 'The hotel registers you. Ask for the slip when you check out.'],
-        ['Moving', 'Moved? Register again', 'Another hotel or a flat means a new registration, also within 3 days.'],
-        ['Important', 'Missed the 3 days?', 'A fine from 2.2 million soums, and if it is not paid — expulsion.', 'red']],
-    hotel: 'HOTEL', day: 'Day', move: 'Moving into a flat',
-    h1K: 'After arrival', h1H: 'Registered at the hotel', ok1: 'The hotel does it',
-    h2K: 'A new place', h2H: 'Registered in the flat', ok2: 'The owner of the flat does it',
-    owner: 'I will register you', h3K: 'Registration late', h3H: 'What happens', r1L: 'Fine', r1V: 'from 2.2 million soums', r2L: 'If not paid', r2V: 'expulsion from the country', fst: 'FINE',
-    final: { title: 'The 3-day rule', items: [{ text: 'Arrived — registered within 3 days' }, { text: 'Changed hotel — again within 3 days' }, { text: 'In a flat, the owner registers you' }, { text: 'Not sure? Ask', small: 'The adaptation specialist will help', next: true }] },
+    c: [['Arrival', '3 working days', 'That is how long you have to be registered after you enter. A hotel does it on check-in.'],
+        ['Moving', 'New address — register again', 'Same city: by the next working day. Another region: within 3 working days.'],
+        ['Important', 'Missed it?', 'A fine from 2.2 million soums; expulsion and an entry ban of up to 3 years are possible.', 'red']],
+    hotel: 'HOTEL', day: 'Work day', next: 'Next working day', late: 'Later', move: 'Moving into a flat',
+    h1K: 'After you enter', h1H: 'Registration — 3 working days', ok1: 'A hotel does it on check-in',
+    h2K: 'Moving within the city', h2H: 'Registered in the flat', ok2: 'The owner of the flat does it',
+    owner: 'I will register you', h3K: 'Late', h3H: 'What happens', r1L: 'Fine', r1V: 'from 2.2 million soums', r2L: 'Also possible', r2V: 'expulsion and an entry ban', fst: 'FINE',
+    final: { title: 'The 3-working-day rule', items: [{ text: 'After you enter — 3 working days' }, { text: 'A hotel registers you at once' }, { text: 'Moving in the city — by the next working day' }, { text: 'Legal basis: Presidential Decree UP-255', small: 'of 01.12.2026 · text on lex.uz', next: true }] },
   },
   uz: {
-    c: [['Kelish', 'Mehmonxona — 3 kunda', 'Roʻyxatni mehmonxona rasmiylashtiradi. Ketishda talonni oling.'],
-        ['Koʻchish', 'Joy oʻzgardi — qaytadan', 'Boshqa mehmonxona yoki kvartira — yangi roʻyxat, u ham 3 kunda.'],
-        ['Muhim', '3 kunda ulgurmadingizmi?', '2,2 mln soʻmdan jarima, toʻlanmasa — mamlakatdan chiqarib yuborish.', 'red']],
-    hotel: 'HOTEL', day: 'Kun', move: 'Kvartiraga koʻchish',
-    h1K: 'Kelgandan keyin', h1H: 'Mehmonxonada roʻyxat', ok1: 'Mehmonxona rasmiylashtiradi',
-    h2K: 'Yangi joy', h2H: 'Kvartirada roʻyxat', ok2: 'Uy egasi rasmiylashtiradi',
-    owner: 'Sizni roʻyxatdan oʻtkazaman', h3K: 'Roʻyxat kechikdi', h3H: 'Oqibatlari', r1L: 'Jarima', r1V: '2,2 mln soʻmdan', r2L: 'Toʻlanmasa', r2V: 'mamlakatdan chiqarib yuborish', fst: 'JARIMA',
-    final: { title: '3 kun qoidasi', items: [{ text: 'Keldingiz — 3 kunda roʻyxat' }, { text: 'Mehmonxona oʻzgardi — yana 3 kunda' }, { text: 'Kvartirada uy egasi roʻyxatga oladi' }, { text: 'Ishonchingiz komil emasmi? Soʻrang', small: 'Moslashuv mutaxassisi yordam beradi', next: true }] },
+    c: [['Kelish', '3 ish kuni', 'Kirgandan keyin roʻyxatdan oʻtish uchun shuncha vaqt bor. Mehmonxonada joylashganingizda darhol rasmiylashtiriladi.'],
+        ['Koʻchish', 'Yangi manzil — qaytadan', 'Shu shahar ichida — keyingi ish kunigacha, boshqa viloyatga — 3 ish kunida.'],
+        ['Muhim', 'Ulgurmadingizmi?', '2,2 mln soʻmdan jarima, chiqarib yuborish va 3 yilgacha kirish taqiqi boʻlishi mumkin.', 'red']],
+    hotel: 'HOTEL', day: 'Ish kuni', next: 'Keyingi ish kuni', late: 'Keyin', move: 'Kvartiraga koʻchish',
+    h1K: 'Kirgandan keyin', h1H: 'Roʻyxat — 3 ish kuni', ok1: 'Mehmonxonada — joylashganda darhol',
+    h2K: 'Shu shahar ichida koʻchish', h2H: 'Kvartirada roʻyxat', ok2: 'Uy egasi rasmiylashtiradi',
+    owner: 'Sizni roʻyxatdan oʻtkazaman', h3K: 'Kechikdi', h3H: 'Oqibatlari', r1L: 'Jarima', r1V: '2,2 mln soʻmdan', r2L: 'Shuningdek', r2V: 'chiqarib yuborish va kirish taqiqi', fst: 'JARIMA',
+    final: { title: '3 ish kuni qoidasi', items: [{ text: 'Kirgandan keyin — 3 ish kuni' }, { text: 'Mehmonxona darhol roʻyxatga oladi' }, { text: 'Shahar ichida koʻchish — keyingi ish kunigacha' }, { text: 'Asos — Prezidentning PF-255 Farmoni', small: '01.12.2026 · matni lex.uz’da', next: true }] },
   },
 });
 document.getElementById('stage').insertAdjacentHTML('beforeend', person('me') + person('owner', { bag: false, jacket: '#4a524f', hair: '#6b726f', z: 5 }));
@@ -112,7 +114,7 @@ for (const k of ['h1K', 'h1H', 'h2K', 'h2H', 'h3K', 'h3H', 'r1L', 'r1V', 'r2L', 
 $('ok1T').textContent = T.ok1; $('ok2T').textContent = T.ok2; $('moveT').textContent = T.move; $('b1').textContent = T.owner; $('hotelT').textContent = T.hotel;
 document.querySelectorAll('.ok i').forEach((i) => (i.innerHTML = TICK.replace('<svg', '<svg width="38"')));
 const pip = (n) => Array.from({ length: n }, (_, i) => `<span>${T.day} ${i + 1}</span>`).join('');
-$('p1').innerHTML = pip(3); $('p2').innerHTML = pip(3); $('p3').innerHTML = pip(4);
+$('p1').innerHTML = pip(3); $('p2').innerHTML = `<span>${T.next}</span>`; $('p3').innerHTML = pip(3) + `<span>${T.late}</span>`;
 
 function render(t) {
   const cam = key(t, [[0, 0], [8.4, 0], [10.6, 1150], [30, 1150]]);

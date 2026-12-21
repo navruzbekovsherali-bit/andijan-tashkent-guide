@@ -46,6 +46,8 @@ Arizani **barcha masʼul rahbarlar kelishishi va imzolashi** kerak. Faqat ariza 
 - Bank limiti doirasidagi turar joyni tanlang.
 - **Barcha cheklarning asl nusxalarini**, chiptalar va boarding talonlarni saqlang.
 
+> **Muhim.** Safar 3 kundan ortiq davom etsa, yangi joyda safar muddatiga roʻyxat kerak. Mehmonxonada uni joylashganingizda rasmiylashtiradi; asosiy roʻyxat bekor qilinmaydi (Prezidentning PF-255 Farmoni, 1-ilova, 44-band). Batafsil — [«Roʻyxat: 3 ish kuni qoidasi»](../registration/) sahifasida.
+
 ## 3. Qaytgandan keyin: hisobot
 
 **Qaytganingizdan keyin 3 kun ichida hisobot topshiring.**

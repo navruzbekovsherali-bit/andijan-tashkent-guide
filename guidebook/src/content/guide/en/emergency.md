@@ -75,7 +75,7 @@ There are always people nearby who are ready to help.
 
 ## Good to know
 
-1. **Registration.** Foreign citizens must be registered at their place of stay. Make sure yours is done on time. There is more on the "Your first 72 hours after arrival" page.
+1. **Registration.** Foreign citizens must be registered at their place of stay. The deadline is 3 working days after you enter (Presidential Decree UP-255 of 01.12.2026). There is more on the "Registration: the 3-working-day rule" page.
 2. **Health insurance.** Emergency ambulance care is free, but for treatment in private clinics it is better to have voluntary health insurance (ДМС). Check your benefits package at the bank.
 3. **Government services.** Install the MyGov app ([my.gov.uz](https://my.gov.uz)). There you can check the status of your documents and get many certificates online.
 4. **Safety.** Uzbekistan is one of the safest countries, but the basic rules still apply: do not leave your belongings unattended, and respect local traditions.

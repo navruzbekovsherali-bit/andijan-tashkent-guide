@@ -63,6 +63,6 @@ Bank sizni ishga taklif qiladi va taklif qiluvchi tomon boʻladi, shuning uchun 
 
 1. **Moslashuv boʻyicha mutaxassisga** viza olinganini **xabar bering** va kelish sanasini kelishib oling.
 2. **Narsalaringizni yigʻing** — roʻyxat [«Oʻzingiz bilan nima olish kerak»](../packing/) sahifasida.
-3. **Kelgandan keyin** yashash joyi boʻyicha roʻyxatdan oʻtish uchun 3 kuningiz bor — batafsil [«Roʻyxat: 3 kun qoidasi»](../registration/) sahifasida.
+3. **Kelgandan keyin** turgan joy boʻyicha roʻyxatdan oʻtish uchun 3 ish kuningiz bor (Prezidentning 01.12.2026 yildagi PF-255 Farmoni) — batafsil [«Roʻyxat: 3 ish kuni qoidasi»](../registration/) sahifasida.
 
 > **Maslahat.** Viza va pasportni suratga olib, telefonda va bulutda saqlang. Hujjat yoʻqolsa, nusxa uni tiklashni ancha osonlashtiradi.

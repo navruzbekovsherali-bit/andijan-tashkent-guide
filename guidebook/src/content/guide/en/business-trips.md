@@ -46,6 +46,8 @@ The request must be **approved and signed by all responsible managers**. Only tr
 - Choose accommodation within the bank's limit.
 - **Keep the originals of all receipts**, tickets and boarding passes.
 
+> **Important.** If the trip lasts more than 3 days, you need a registration at the new place for the length of the trip. A hotel does it on check-in; your main registration stays (Presidential Decree UP-255, Annex 1, item 44). See [“Registration: the 3-working-day rule”](../registration/).
+
 ## 3. After you return: the report
 
 **Submit your report within 3 days of returning.**

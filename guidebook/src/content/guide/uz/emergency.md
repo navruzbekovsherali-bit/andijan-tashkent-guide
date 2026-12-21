@@ -75,7 +75,7 @@ Yoningizda doimo yordam berishga tayyor odamlar bor.
 
 ## Bilish foydali
 
-1. **Roʻyxatdan oʻtish.** Xorijiy fuqarolar vaqtincha turgan joy boʻyicha roʻyxatda boʻlishi shart. U oʻz vaqtida rasmiylashtirilganiga ishonch hosil qiling — batafsil «Yetib kelgandan keyingi dastlabki 72 soat» sahifasida.
+1. **Roʻyxatdan oʻtish.** Xorijiy fuqarolar vaqtincha turgan joy boʻyicha roʻyxatda boʻlishi shart. Muddat — kirgandan keyin 3 ish kuni (Prezidentning 01.12.2026 yildagi PF-255 Farmoni) — batafsil «Roʻyxat: 3 ish kuni qoidasi» sahifasida.
 2. **Tibbiy sugʻurta.** Favqulodda holatlarda tez yordam bepul, lekin xususiy klinikalarda davolanish uchun ITS polisi boʻlgani maʼqul. Bankdagi ijtimoiy paketingizni tekshiring.
 3. **Davlat xizmatlari.** MyGov ilovasini oʻrnating ([my.gov.uz](https://my.gov.uz)) — u yerda hujjatlar holatini tekshirish va koʻplab maʼlumotnomalarni onlayn olish mumkin.
 4. **Xavfsizlik.** Oʻzbekiston — eng xavfsiz mamlakatlardan biri, lekin asosiy qoidalarni hech kim bekor qilmagan: narsalaringizni qarovsiz qoldirmang va mahalliy anʼanalarni hurmat qiling.

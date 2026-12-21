@@ -7,6 +7,8 @@ order: 20
 checked: 2026-10-26
 needsConfirmation: true
 sources:
+  - title: 'Oʻzbekiston Respublikasi Prezidentining 01.12.2026 yildagi PF-255-son Farmoni (02.12.2026 dan amal qiladi)'
+    url: 'https://lex.uz/docs/8644102'
   - title: 'Xorijiy fuqarolarni roʻyxatga olish toʻgʻrisidagi OʻRQ-1074 qonuni'
     url: 'https://lex.uz/ru/docs/7627933'
   - title: 'E-mehmon — xorijiy fuqarolarni roʻyxatga olish'
@@ -15,8 +17,8 @@ sources:
     url: 'https://uzimei.uz'
 tldr:
   - 'Aeroportda telefonni «qizil yoʻlak»da deklaratsiya qiling — aks holda IMEI’ni roʻyxatdan oʻtkazishda uning narxining 30% ini toʻlaysiz.'
-  - 'Turgan joy boʻyicha roʻyxat — 3 kun ichida. Mehmonxonada buni mehmonxona qiladi, kvartirada — uy egasi: oʻzingiz roʻyxatdan oʻta olmaysiz.'
-  - 'Roʻyxatni kechiktirganlik uchun — 5 BHMdan (2,2 mln soʻm) jarima; jarimani toʻlamaslik mamlakatdan chiqarib yuborishga olib kelishi mumkin.'
+  - 'Turgan joy boʻyicha roʻyxat — 3 ish kuni ichida (Prezidentning PF-255 Farmoni). Mehmonxonada joylashganingizda darhol, kvartirada — uy egasi rasmiylashtiradi.'
+  - 'Qoidabuzarlik uchun — 5 BHMdan (2,2 mln soʻm) jarima; chiqarib yuborish va kirish taqiqi boʻlishi mumkin.'
   - 'Birinchi kunning oʻzidayoq moslashuv boʻyicha mutaxassis bilan bogʻlaning va unga manzilingizni ayting.'
 faq:
   - q: 'IMEI’ni roʻyxatdan oʻtkazish uchun necha kun bor?'
@@ -24,9 +26,9 @@ faq:
   - q: 'Telefonni bojxonada deklaratsiya qilish kerakmi?'
     a: 'Ha. Bojxona deklaratsiyasisiz IMEI’ni roʻyxatdan oʻtkazishda qurilma qiymatining 30% ini, 01.01.2027 dan — 20% ini toʻlashga toʻgʻri keladi. Aeroportlarda telefonni QR-kod orqali onlayn deklaratsiya qilish mumkin.'
   - q: 'Vaqtincha turgan joy boʻyicha qaysi muddatda roʻyxatdan oʻtish kerak?'
-    a: 'Yetib kelgandan yoki yangi joyga koʻchgandan keyin 3 kun ichida. Rossiya fuqarolari Oʻzbekistonda 15 kungacha boʻlsa, roʻyxat talab qilinmaydi. Bu ish kunlarimi yoki kalendar kunlarimi, moslashuv boʻyicha mutaxassisdan aniqlang.'
+    a: 'Kirgandan keyin 3 ish kuni ichida: hisob keyingi kunning 00:01 soatidan boshlanadi, dam olish va bayram kunlari hisobga olinmaydi. Shu shahar ichida koʻchganda — keyingi ish kunidan kechikmay, boshqa viloyatga — 3 ish kuni ichida (Prezidentning 01.12.2026 yildagi PF-255 Farmoni, 1-ilova, 11 va 43-bandlar).'
   - q: 'Roʻyxatdan kechiksam nima boʻladi?'
-    a: 'Jarima: 10 sutkagacha kechiktirish uchun 5 BHM (2,2 mln soʻm), 10 dan 30 sutkagacha — 10 BHM, 30 sutkadan ortiq — 20 BHM. Jarima toʻlanmasa, mamlakatdan chiqarib yuborish va 1 yilga, takroriy buzilishda — 3 yilga kirish taqiqi xavfi bor.'
+    a: 'Maʼmuriy javobgarlik toʻgʻrisidagi kodeks boʻyicha jarima: 10 sutkagacha kechiktirish uchun 5 BHM (2,2 mln soʻm), 10 dan 30 sutkagacha — 10 BHM, 30 sutkadan ortiq — 20 BHM. Mamlakatdan chiqarib yuborish va 1 yildan 3 yilgacha kirish taqiqi boʻlishi mumkin (PF-255, 1-ilova, 79-band).'
 ---
 
 Bu dastlabki kunlar uchun eng muhim sahifa. Bosqichlarni tartib bilan bajaring: telefoningiz ishlashi va mamlakatda qonuniy boʻlishingiz ularga bogʻliq.
@@ -57,10 +59,10 @@ Bu dastlabki kunlar uchun eng muhim sahifa. Bosqichlarni tartib bilan bajaring: 
 <div class="video-reel" data-reel="hotel"></div>
 
 1. **Vaqtincha turgan joy boʻyicha roʻyxatdan oʻting.** Bu sizning asosiy huquqiy qadamingiz.
-   - **Mehmonxonada** roʻyxat avtomatik rasmiylashtiriladi. Chiqib ketayotganda roʻyxatga olish talonining chop etilgan nusxasini soʻrang.
-   - **Kvartirada** roʻyxatni **uy egasi** rasmiylashtiradi — [emehmon.uz](https://emehmon.uz) orqali yoki migratsiya boʻlimida. Oʻzingiz roʻyxatdan oʻta olmaysiz: arizani qabul qiluvchi tomon beradi, kechiktirish uchun jarima esa sizga ham, unga ham solinadi.
-   - **Ijara shartnomasini imzolashdan oldin** uy egasi sizni roʻyxatdan oʻtkazishga va rasmiy shartnoma tuzishga rozi ekaniga ishonch hosil qiling. Baʼzi ijaraga beruvchilar bundan qochadi — unda roʻyxat boʻlmaydi va muammo sizda boʻladi. Ikkilansangiz, darhol moslashuv boʻyicha mutaxassisga ayting.
-2. **Hujjatlarni tayyorlang:** xorijga chiqish pasporti, oldingi yashash joyidan talon (agar boʻlsa), uy egasining roziligi.
+   - **Mehmonxonada** roʻyxat joylashganingizda darhol rasmiylashtiriladi, buning uchun mehmonxona javob beradi. QR-kodli qayd varagʻini saqlang.
+   - **Kvartirada** roʻyxatni **uy egasi** rasmiylashtiradi — [emehmon.uz](https://emehmon.uz) orqali OneID bilan yoki migratsiya boʻlimida, 3 ish kuni ichida. Ijara shartnomasi soliq organida hisobga olingan boʻlsa va uy egasi ariza bermagan boʻlsa, oʻzingiz murojaat qilishingiz mumkin.
+   - **Ijara shartnomasini imzolashdan oldin** uy egasi sizni roʻyxatdan oʻtkazishga va rasmiy shartnoma tuzishga rozi ekaniga ishonch hosil qiling. Ikkilansangiz, darhol moslashuv boʻyicha mutaxassisga ayting.
+2. **Hujjatlarni tayyorlang:** xorijga chiqish pasporti, uy egasining pasporti yoki ID-kartasi (yoki notarial roziligi), ish beruvchining talabnomasi — uni moslashuv boʻyicha mutaxassis tayyorlaydi.
 3. **Buddy bilan tanishing.** Murabbiyingiz bank hayotiga tezroq qoʻshilishga yordam beradi.
 
 <div class="video-reel" data-reel="apartment"></div>
@@ -69,30 +71,23 @@ Bu dastlabki kunlar uchun eng muhim sahifa. Bosqichlarni tartib bilan bajaring: 
 
 <div class="video-reel" data-reel="imei"></div>
 
-1. **Roʻyxat rasmiylashtirilganini tekshiring.** Muddat — yetib kelgandan keyin 3 kun. Har safar yangi joyga koʻchganda roʻyxat qaytadan, shuningdek 3 kun ichida rasmiylashtiriladi — batafsil [«Roʻyxat: 3 kun qoidasi»](../registration/) sahifasida.
+1. **Roʻyxat rasmiylashtirilganini tekshiring.** Muddat — kirgandan keyin 3 ish kuni. Koʻchganda roʻyxat qaytadan rasmiylashtiriladi: shu shahar ichida — keyingi ish kunidan kechikmay, boshqa viloyatga — 3 ish kuni ichida. Batafsil — [«Roʻyxat: 3 ish kuni qoidasi»](../registration/) sahifasida.
 2. Agar mahalliy SIM-kartadan foydalansangiz, **telefon IMEI’sini** [uzimei.uz](https://uzimei.uz) saytida **roʻyxatdan oʻtkazing**. Holatni `*1170#` buyrugʻi bilan, IMEI’ni SMS orqali 1170 raqamiga yuborib, uzimei.uz yoki my.gov.uz saytida tekshirish mumkin.
-3. **Hujjatlarni saqlang:** bojxona deklaratsiyasi, roʻyxatga olish taloni, ijara shartnomasi.
+3. **Hujjatlarni saqlang:** bojxona deklaratsiyasi, QR-kodli roʻyxat qayd varagʻi, ijara shartnomasi.
 
 > **Muhim.** IMEI’ni mahalliy SIM-kartadan birinchi foydalanilgandan keyin **30 kun** ichida roʻyxatdan oʻtkazish kerak. Ulgurmasangiz, telefon roʻyxatdan oʻtkazilguncha mobil tarmoqdan uziladi. Shu 30 kun ichida yigʻim kamroq. Rouming rejimidagi xorijiy SIM-karta bilan roʻyxatdan oʻtkazish shart emas.
 
-## Roʻyxatdan oʻtish muddatlari va jarimalar
+## Roʻyxat muddatlari: qisqacha
 
-| Kim | Roʻyxatdan oʻtish muddati |
+| Vaziyat | Muddat |
 |---|---|
-| Rossiya fuqarolari | 15 kungacha boʻlganda talab qilinmaydi |
-| Boshqa xorijiy fuqarolar | 3 kun ichida |
-| Yangi joyga koʻchganda | 3 kun ichida |
+| Kelgandan keyin | **3 ish kuni**, kirgan kundan keyingi kunning 00:01 soatidan (11-band) |
+| Mehmonxona | joylashganingizda darhol — mehmonxona rasmiylashtiradi (13-band) |
+| Shu shahar ichida koʻchish | keyingi ish kunidan kechikmay (43-band) |
+| Boshqa viloyatga koʻchish | eski manzildan ketgandan keyin 3 ish kuni (43-band) |
 
-> **HR bilan aniqlang.** Roʻyxatga olish toʻgʻrisidagi yangi qonunga (OʻRQ-1074, 2025-yil oktabrdan amal qiladi) koʻra bu ish kunlarimi yoki kalendar kunlarimi, hali solishtirilmagan. Xavf-xatarsiz boʻlishi uchun kalendar kunlarini hisoblang.
+Bandlar **Prezidentning 01.12.2026 yildagi PF-255-son Farmoni** bilan tasdiqlangan Nizom boʻyicha (02.12.2026 dan amal qiladi). Batafsil, jarimalar va Farmon matniga havolalar — [«Roʻyxat: 3 ish kuni qoidasi»](../registration/) sahifasida.
 
-| Kechiktirish | Jarima |
-|---|---|
-| 10 sutkagacha | 5 BHM — 2,2 mln soʻm |
-| 10 dan 30 sutkagacha | 10 BHM — 4,4 mln soʻm |
-| 30 sutkadan ortiq | 20 BHM — 8,8 mln soʻm |
-
-Summalar 440 000 soʻmlik BHM (01.09.2026 dan) boʻyicha hisoblangan. Jarima toʻlanmasa, mamlakatdan chiqarib yuborish va 1 yilga, takroriy buzilishda — 3 yilga kirish taqiqi xavfi bor.
-
-> **HR bilan aniqlang.** Jarimalarni qatʼiylashtirish toʻgʻrisidagi qonun loyihasi qayta ishlanmoqda. Amaldagi tahririni moslashuv boʻyicha mutaxassisdan aniqlang.
+> **Diqqat.** Qoʻllanma qonunni oddiy soʻzlar bilan qayta hikoya qiladi va rasmiy tushuntirish hisoblanmaydi. Faqat [PF-255 Farmoni matni](https://lex.uz/docs/8644102) yuridik kuchga ega.
 
 Agar barcha bosqichlarni bajargan boʻlsangiz — ajoyib. Bu moslashuvning eng muhim bosqichlaridan biri, keyin osonroq boʻladi. Biror narsa tushunarsiz boʻlsa, moslashuv boʻyicha mutaxassisdan soʻrashdan tortinmang: hatto oddiy savollar ham — odatiy hol.
